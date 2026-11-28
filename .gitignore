@@ -1,6 +1,7 @@
 # Entornos virtuales
 .venv/
 **/.venv/
+**/venv/
 
 # Cache de Python
 __pycache__/

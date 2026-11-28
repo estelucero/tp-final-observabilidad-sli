@@ -1,0 +1,25 @@
+# Entornos virtuales
+.venv/
+**/.venv/
+
+# Cache de Python
+__pycache__/
+*.py[cod]
+
+# Datos y descargas
+data/
+downloads/
+
+# Lock de ejecución
+.experiments.lock
+
+# Resultados de experimentos (descomentar para no versionarlos)
+# locust/results/
+
+# Variables de entorno y logs
+.env
+*.log
+.venv/
+__pycache__/
+*.pyc
+data/*.jsonl

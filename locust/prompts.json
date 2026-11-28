@@ -1,0 +1,152 @@
+[
+  {
+    "id": "P001",
+    "category": "sistemas_operativos",
+    "prompt": "La planificación de procesos determina cómo se distribuye el tiempo de CPU entre aplicaciones que compiten por recursos limitados. Considera un servidor que ejecuta tareas interactivas, operaciones de entrada y salida y trabajos de cálculo intensivo. Describe las diferencias entre planificación preventiva y cooperativa, explica cómo funcionan las prioridades y los cambios de contexto, y analiza el efecto que produce un quantum demasiado corto o demasiado largo. Incluye un ejemplo de interacción entre procesos con necesidades diferentes y relaciona las decisiones del planificador con la latencia, la equidad y el rendimiento global. Desarrolla una explicación técnica extensa, organizada en varios párrafos, sin limitarte a enumerar definiciones."
+  },
+  {
+    "id": "P002",
+    "category": "redes",
+    "prompt": "Un navegador establece una conexión segura con un servidor web antes de intercambiar información de una aplicación. Describe el papel de los certificados digitales, las autoridades certificantes y la negociación de claves durante una sesión TLS moderna. Diferencia la autenticación del servidor de la generación de claves simétricas y explica por qué el cifrado asimétrico no se utiliza para proteger directamente todos los datos de la sesión. Considera también qué ocurre cuando el certificado ha expirado o el nombre del servidor no coincide con el certificado presentado. Elabora una explicación técnica detallada con ejemplos conceptuales que permitan comprender cada etapa y su relación con la seguridad de las comunicaciones."
+  },
+  {
+    "id": "P003",
+    "category": "bases_de_datos",
+    "prompt": "En una plataforma de comercio electrónico, distintas operaciones pueden consultar y modificar simultáneamente el inventario disponible de un producto. Explica cómo una base de datos relacional utiliza transacciones para conservar la integridad de la información frente a solicitudes concurrentes. Diferencia atomicidad, consistencia, aislamiento y durabilidad, y describe situaciones en las que una lectura podría observar cambios inesperados si el aislamiento resulta insuficiente. Analiza el papel de los bloqueos y del control de concurrencia mediante múltiples versiones, incluyendo sus posibles costos sobre el rendimiento. Presenta una explicación desarrollada en varios párrafos, con un ejemplo de compra concurrente y una comparación entre las alternativas de implementación."
+  },
+  {
+    "id": "P004",
+    "category": "ingenieria_software",
+    "prompt": "El mantenimiento de una aplicación empresarial se vuelve difícil cuando sus componentes mezclan reglas de negocio, acceso a datos y detalles de presentación. Propone una organización modular que permita separar estas responsabilidades sin introducir complejidad innecesaria. Describe cómo las interfaces y la inversión de dependencias pueden facilitar las pruebas automatizadas y la sustitución de componentes. Considera un ejemplo de procesamiento de pedidos que necesita consultar inventario, calcular importes y guardar resultados. Explica las ventajas y limitaciones de separar la lógica del dominio de la infraestructura, así como los criterios para decidir cuándo resulta conveniente introducir nuevas capas. Desarrolla una respuesta extensa con argumentos técnicos y ejemplos concretos."
+  },
+  {
+    "id": "P005",
+    "category": "inteligencia_artificial",
+    "prompt": "Los modelos de lenguaje generan texto mediante predicciones sucesivas de unidades llamadas tokens. Describe cómo una arquitectura basada en transformadores representa las entradas y utiliza mecanismos de atención para establecer relaciones entre diferentes posiciones de una secuencia. Explica la diferencia entre el procesamiento inicial del contexto y la generación autorregresiva de nuevos tokens, considerando sus necesidades de memoria y capacidad de cálculo. Analiza también cómo la longitud de la entrada y la cantidad de tokens solicitados pueden afectar la latencia de una aplicación. Desarrolla una explicación técnica detallada que incluya ejemplos conceptuales y relacione estos mecanismos con el funcionamiento de un servicio de inferencia utilizado por múltiples usuarios."
+  },
+  {
+    "id": "P006",
+    "category": "seguridad",
+    "prompt": "Una organización necesita administrar el acceso a sus aplicaciones internas sin conceder permisos excesivos a sus empleados. Explica cómo se pueden combinar autenticación, autorización y control de acceso basado en roles para proteger información sensible. Describe el principio de mínimo privilegio y analiza los problemas que aparecen cuando una cuenta conserva permisos que ya no necesita. Considera además el registro de eventos, la revisión periódica de autorizaciones y la separación de funciones entre usuarios administrativos y operativos. Presenta un ejemplo de aplicación con diferentes perfiles de acceso y desarrolla una explicación técnica amplia sobre las ventajas, limitaciones y responsabilidades de cada mecanismo dentro de una estrategia de seguridad."
+  },
+  {
+    "id": "P007",
+    "category": "sistemas_operativos",
+    "prompt": "La memoria virtual permite que una aplicación utilice un espacio de direcciones independiente de la ubicación física de sus datos. Describe cómo intervienen las tablas de páginas, la unidad de administración de memoria y la traducción de direcciones durante la ejecución de instrucciones. Explica qué sucede cuando una página requerida no está presente en memoria y diferencia un fallo de página de una operación de intercambio hacia disco. Considera las consecuencias que puede tener una cantidad insuficiente de memoria física cuando varios procesos trabajan al mismo tiempo. Desarrolla una respuesta técnica extensa con ejemplos que relacionen la organización de la memoria, el aislamiento de procesos y el rendimiento observado por las aplicaciones."
+  },
+  {
+    "id": "P008",
+    "category": "redes",
+    "prompt": "El transporte confiable de información entre aplicaciones depende de mecanismos que compensan pérdidas y diferencias de velocidad en una red. Compara las características de TCP y UDP considerando el establecimiento de conexiones, el orden de entrega y el control de flujo. Describe cómo TCP utiliza números de secuencia, confirmaciones y retransmisiones para recuperar datos que no llegaron a destino. Analiza por qué una aplicación de comunicación interactiva podría preferir UDP y qué responsabilidades adicionales tendría que asumir. Incluye ejemplos de servicios con requisitos diferentes de latencia y confiabilidad, y desarrolla una explicación técnica detallada que permita comprender cómo las decisiones del protocolo influyen sobre la experiencia de los usuarios."
+  },
+  {
+    "id": "P009",
+    "category": "bases_de_datos",
+    "prompt": "Una consulta que inicialmente responde con rapidez puede degradarse cuando una tabla acumula millones de registros. Describe cómo los índices permiten localizar información sin recorrer necesariamente todas las filas y explica la estructura conceptual de un índice basado en árboles balanceados. Considera una aplicación que filtra transacciones por fecha, cliente y estado, y analiza cómo el orden de las columnas puede modificar la utilidad de un índice compuesto. Explica también los costos de almacenamiento y mantenimiento que aparecen al insertar o actualizar registros. Desarrolla una respuesta técnica amplia con ejemplos de consultas, criterios para seleccionar índices y una explicación del papel que cumple el optimizador de la base de datos."
+  },
+  {
+    "id": "P010",
+    "category": "ingenieria_software",
+    "prompt": "La integración continua busca detectar problemas de software antes de que los cambios lleguen a un entorno de producción. Describe cómo organizar un proceso automatizado que compile una aplicación, ejecute pruebas y valide su configuración después de cada modificación del código fuente. Diferencia las pruebas unitarias, de integración y de extremo a extremo, considerando el costo y la información que aporta cada una. Analiza la importancia de generar artefactos reproducibles, mantener dependencias controladas y conservar registros de los resultados. Presenta un ejemplo de una aplicación web con una base de datos y desarrolla una explicación extensa sobre cómo diseñar un proceso de validación confiable sin introducir tiempos de ejecución innecesarios."
+  },
+  {
+    "id": "P011",
+    "category": "inteligencia_artificial",
+    "prompt": "Un sistema de recuperación de información debe seleccionar documentos relevantes antes de entregar contexto a un modelo de lenguaje. Explica cómo funcionan las representaciones vectoriales y las medidas de similitud utilizadas para comparar textos con significados relacionados. Diferencia una búsqueda semántica de una consulta exacta por identificador y analiza en qué circunstancias conviene combinar ambas estrategias. Considera un conjunto de documentos técnicos con metadatos sobre fechas, categorías y versiones, describiendo cómo los filtros pueden mejorar la precisión de los resultados. Desarrolla una explicación técnica extensa que incluya ejemplos de consultas, limitaciones de las representaciones vectoriales y criterios para evaluar la calidad de la información recuperada."
+  },
+  {
+    "id": "P012",
+    "category": "seguridad",
+    "prompt": "Los sistemas operativos proporcionan mecanismos para limitar las acciones que puede realizar un proceso sobre archivos y recursos compartidos. Describe cómo funcionan los permisos de lectura, escritura y ejecución en un sistema Linux, diferenciando propietario, grupo y otros usuarios. Explica por qué un servicio de red debería ejecutarse con una cuenta dedicada en lugar de utilizar privilegios administrativos. Considera un servicio que necesita leer archivos de configuración, escribir registros y escuchar conexiones locales, y propone una distribución razonable de propietarios y permisos. Desarrolla una explicación técnica amplia que relacione el aislamiento de procesos, la reducción de la superficie de ataque y las consecuencias de una configuración demasiado permisiva."
+  },
+  {
+    "id": "P013",
+    "category": "sistemas_operativos",
+    "prompt": "Cuando varios hilos modifican una estructura de datos compartida pueden aparecer resultados incorrectos que dependen del orden de ejecución. Describe el concepto de condición de carrera y explica cómo una sección crítica permite identificar las operaciones que necesitan coordinación. Compara el funcionamiento de mutex, semáforos y variables de condición mediante ejemplos de acceso a recursos compartidos. Considera también cómo puede producirse un interbloqueo cuando diferentes tareas adquieren recursos en órdenes incompatibles. Analiza las consecuencias de utilizar mecanismos de sincronización demasiado amplios sobre el rendimiento. Elabora una explicación extensa que permita comprender la relación entre concurrencia, exclusión mutua, progreso y diseño de aplicaciones que ejecutan múltiples tareas."
+  },
+  {
+    "id": "P014",
+    "category": "redes",
+    "prompt": "Una infraestructura de aplicaciones distribuidas utiliza nombres de dominio para localizar servidores cuyos domicilios de red pueden cambiar con el tiempo. Describe cómo funciona una resolución DNS desde la perspectiva de una aplicación, diferenciando resolutores recursivos y servidores autoritativos. Explica qué información proporcionan distintos tipos de registros y cómo los tiempos de vida influyen sobre el almacenamiento temporal de respuestas. Considera una migración de servidores y analiza por qué algunos clientes pueden seguir utilizando una dirección anterior durante cierto período. Desarrolla una explicación técnica detallada con ejemplos que relacionen la jerarquía de nombres, la disponibilidad del servicio, la propagación de cambios y las decisiones de configuración de caché."
+  },
+  {
+    "id": "P015",
+    "category": "bases_de_datos",
+    "prompt": "Una aplicación necesita conservar datos estructurados y recuperar información a partir de relaciones entre distintas entidades. Describe cómo el diseño relacional utiliza claves primarias, claves foráneas y restricciones para representar esas relaciones y mantener la integridad de los registros. Explica qué problemas pueden aparecer cuando se duplican datos innecesariamente y cómo la normalización ayuda a reducir anomalías de actualización. Considera también situaciones donde una representación parcialmente desnormalizada podría resultar útil para mejorar consultas frecuentes. Desarrolla una respuesta técnica extensa utilizando como ejemplo un sistema de clientes, pedidos y productos, y analiza los compromisos entre integridad, simplicidad del modelo, rendimiento de lectura y mantenimiento de la información."
+  },
+  {
+    "id": "P016",
+    "category": "ingenieria_software",
+    "prompt": "El diseño de una API requiere definir contratos claros entre aplicaciones que pueden evolucionar de forma independiente. Describe cómo organizar recursos y operaciones en una interfaz HTTP, considerando los métodos de solicitud, códigos de estado y formatos de representación. Explica la importancia de validar los datos de entrada y proporcionar errores que permitan identificar problemas sin revelar información interna innecesaria. Considera además cómo introducir cambios compatibles cuando existen consumidores que utilizan versiones anteriores del servicio. Desarrolla una explicación técnica amplia con ejemplos de creación y consulta de registros, diferenciando los errores del cliente de los problemas del servidor y analizando cómo la documentación contribuye a mantener contratos previsibles."
+  },
+  {
+    "id": "P017",
+    "category": "inteligencia_artificial",
+    "prompt": "La cuantización de modelos permite representar parámetros numéricos con una precisión menor para reducir el espacio necesario durante la inferencia. Describe las diferencias conceptuales entre representaciones de punto flotante y representaciones cuantizadas, considerando sus efectos sobre memoria, operaciones de cálculo y calidad de las respuestas. Explica por qué reducir la precisión de los parámetros no implica necesariamente una reducción proporcional de la latencia en cualquier dispositivo. Considera un modelo ejecutado en un servidor sin aceleradores especializados y analiza la relación entre tamaño del modelo, ancho de banda de memoria y rendimiento. Desarrolla una respuesta extensa con ejemplos que permitan comprender los compromisos de seleccionar diferentes niveles de cuantización."
+  },
+  {
+    "id": "P018",
+    "category": "seguridad",
+    "prompt": "La conservación de registros de actividad permite investigar incidentes y comprender el comportamiento de los servicios informáticos. Explica qué información debería incluir un registro de eventos para relacionar operaciones realizadas por diferentes componentes de una aplicación. Describe la importancia de utilizar marcas temporales consistentes, identificadores de solicitud y niveles de severidad que permitan distinguir situaciones normales de errores. Considera los riesgos de almacenar información personal o credenciales en los registros y analiza medidas para limitar su exposición. Desarrolla una explicación técnica amplia que incluya criterios de retención, control de acceso, integridad y correlación de eventos, utilizando como ejemplo una aplicación que procesa solicitudes a través de varios servicios."
+  },
+  {
+    "id": "P019",
+    "category": "sistemas_operativos",
+    "prompt": "El funcionamiento de un dispositivo de almacenamiento depende de la coordinación entre aplicaciones, sistema de archivos y controladores del sistema operativo. Describe cómo una operación de lectura puede recorrer distintas capas antes de recuperar los datos requeridos por un proceso. Explica la función de la caché de páginas y diferencia los accesos satisfechos desde memoria de aquellos que requieren operaciones físicas sobre el dispositivo. Considera las consecuencias de una escritura almacenada temporalmente cuando ocurre una interrupción inesperada del sistema. Desarrolla una explicación técnica extensa que relacione los mecanismos de almacenamiento, las operaciones de sincronización, la durabilidad de los datos y los efectos observables sobre la latencia de las aplicaciones."
+  },
+  {
+    "id": "P020",
+    "category": "redes",
+    "prompt": "Un servidor puede atender numerosas conexiones simultáneas sin asignar necesariamente un hilo independiente a cada una. Describe cómo funcionan los mecanismos de entrada y salida no bloqueante y la notificación de eventos disponibles en los sistemas operativos modernos. Explica la diferencia entre esperar activamente por una respuesta y suspender una tarea hasta que existan datos disponibles. Considera un servicio HTTP que mantiene conexiones abiertas mientras recibe respuestas de otros componentes y analiza las ventajas y limitaciones de utilizar un bucle de eventos. Desarrolla una respuesta técnica amplia con ejemplos que relacionen el manejo de conexiones, la concurrencia de solicitudes, el consumo de recursos y las operaciones que requieren cálculo intensivo."
+  },
+  {
+    "id": "P021",
+    "category": "bases_de_datos",
+    "prompt": "Los sistemas de almacenamiento deben mantener información recuperable incluso cuando ocurren fallas inesperadas durante operaciones de escritura. Describe cómo un registro anticipado de cambios permite reconstruir el estado consistente de una base de datos después de una interrupción. Explica la diferencia entre confirmar una transacción y escribir inmediatamente todas las páginas modificadas en el almacenamiento definitivo. Considera además el papel de los puntos de control y las copias de seguridad en la recuperación de información. Desarrolla una explicación técnica detallada utilizando un ejemplo de actualización de varias filas, analizando cómo los mecanismos de persistencia influyen en la durabilidad, el rendimiento y los tiempos necesarios para recuperar el servicio."
+  },
+  {
+    "id": "P022",
+    "category": "ingenieria_software",
+    "prompt": "Una aplicación que depende de otros servicios debe contemplar la posibilidad de recibir respuestas lentas o errores temporales. Describe cómo establecer límites de espera, reintentos controlados y mecanismos de aislamiento para evitar que una falla se propague a otros componentes. Explica por qué repetir inmediatamente todas las solicitudes fallidas puede aumentar la carga sobre un servicio que ya presenta dificultades. Considera la diferencia entre operaciones que pueden repetirse de forma segura y aquellas que podrían producir efectos duplicados. Desarrolla una respuesta técnica extensa utilizando un ejemplo de procesamiento de solicitudes distribuidas y analiza cómo estas decisiones contribuyen a mantener la disponibilidad y el comportamiento previsible de una aplicación."
+  },
+  {
+    "id": "P023",
+    "category": "inteligencia_artificial",
+    "prompt": "La evaluación de un servicio de inferencia requiere distinguir entre la calidad del contenido generado y el rendimiento del sistema que lo produce. Describe cómo se pueden definir indicadores de latencia, rendimiento de generación y disponibilidad sin confundirlos con medidas de precisión semántica. Explica por qué las estadísticas de una distribución de tiempos de respuesta pueden mostrar situaciones que no resultan visibles mediante un promedio. Considera además cómo la concurrencia y la longitud de los textos afectan las comparaciones entre configuraciones. Desarrolla una explicación técnica extensa que incluya ejemplos de mediciones, criterios para controlar las condiciones de prueba y limitaciones al interpretar resultados obtenidos en un entorno experimental."
+  },
+  {
+    "id": "P024",
+    "category": "seguridad",
+    "prompt": "Las credenciales utilizadas por aplicaciones automatizadas deben protegerse durante su almacenamiento y utilización. Describe las diferencias entre contraseñas de usuarios, claves privadas y tokens de acceso, considerando cómo cada elemento permite autenticar una operación. Explica por qué no resulta conveniente incluir secretos directamente dentro del código fuente o de archivos que se distribuyen públicamente. Considera estrategias para limitar los permisos asociados a una credencial, establecer períodos de validez y reemplazarla cuando deja de ser necesaria. Desarrolla una respuesta técnica amplia con ejemplos de configuración de servicios, analizando la separación entre información pública y privada, la gestión de accesos y los riesgos de una exposición accidental."
+  },
+  {
+    "id": "P025",
+    "category": "sistemas_operativos",
+    "prompt": "El uso de máquinas virtuales permite ejecutar varios sistemas operativos sobre un mismo equipo físico manteniendo entornos de trabajo separados. Describe cómo un hipervisor administra procesadores virtuales, memoria y dispositivos para proporcionar recursos a los sistemas invitados. Explica la diferencia entre la cantidad de recursos asignados a una máquina virtual y el consumo efectivo de esos recursos sobre el anfitrión. Considera cómo la actividad de otras aplicaciones puede introducir variaciones en las mediciones de rendimiento realizadas dentro de un invitado. Desarrolla una explicación técnica extensa con ejemplos de asignación de recursos, aislamiento y limitaciones de la virtualización al realizar pruebas que requieren condiciones de ejecución comparables."
+  },
+  {
+    "id": "P026",
+    "category": "redes",
+    "prompt": "La distribución de solicitudes entre varias instancias de una aplicación puede mejorar su capacidad para atender usuarios concurrentes. Describe cómo un balanceador de carga selecciona un destino y compara estrategias basadas en rotación, cantidad de conexiones y estado de disponibilidad. Explica las diferencias entre distribuir conexiones de transporte y tomar decisiones utilizando información del protocolo HTTP. Considera una aplicación que mantiene sesiones y analiza qué problemas pueden surgir cuando una solicitud posterior llega a una instancia diferente. Desarrolla una explicación técnica amplia que relacione la distribución de trabajo, la detección de instancias no disponibles, los recursos compartidos y las limitaciones de aumentar horizontalmente la capacidad de un servicio."
+  },
+  {
+    "id": "P027",
+    "category": "bases_de_datos",
+    "prompt": "Los sistemas distribuidos pueden conservar varias copias de la misma información para mejorar la disponibilidad de las consultas. Describe cómo funciona una estrategia de replicación con una instancia principal y una o más réplicas, diferenciando la propagación sincrónica de la asincrónica. Explica por qué una lectura realizada sobre una réplica puede no reflejar inmediatamente una actualización confirmada. Considera las decisiones necesarias cuando una instancia deja de responder y analiza los riesgos de permitir escrituras simultáneas sin coordinación. Desarrolla una respuesta técnica extensa con ejemplos de acceso a registros, analizando las relaciones entre consistencia, disponibilidad, latencia y complejidad operativa de una base de datos replicada."
+  },
+  {
+    "id": "P028",
+    "category": "ingenieria_software",
+    "prompt": "La observabilidad de una aplicación requiere obtener información suficiente para comprender su comportamiento a partir de señales externas. Describe las diferencias entre métricas, registros y trazas, explicando qué preguntas permite responder cada tipo de información. Considera un servicio que comienza a responder lentamente cuando aumenta la cantidad de usuarios y analiza cómo relacionar indicadores de rendimiento con eventos de ejecución y dependencias externas. Explica también por qué agregar identificadores únicos como etiquetas de todas las métricas puede producir problemas de almacenamiento. Desarrolla una respuesta técnica extensa que incluya ejemplos de instrumentación y criterios para seleccionar señales útiles sin introducir una sobrecarga innecesaria sobre el sistema observado."
+  },
+  {
+    "id": "P029",
+    "category": "inteligencia_artificial",
+    "prompt": "Un modelo de lenguaje puede producir respuestas diferentes según los parámetros utilizados durante la selección del próximo token. Describe cómo una distribución de probabilidades se transforma en una decisión de generación y explica el efecto de modificar la temperatura y los mecanismos de selección de candidatos. Diferencia las estrategias deterministas de las que introducen aleatoriedad y considera por qué una semilla fija no garantiza necesariamente resultados idénticos en cualquier entorno de ejecución. Analiza la relación entre diversidad, coherencia y longitud de las respuestas. Desarrolla una explicación técnica amplia con ejemplos conceptuales que permitan comprender cómo configurar la generación para aplicaciones que requieren resultados comparables durante pruebas controladas."
+  },
+  {
+    "id": "P030",
+    "category": "seguridad",
+    "prompt": "La actualización de componentes de software forma parte del mantenimiento de un entorno informático seguro y estable. Describe cómo identificar las dependencias utilizadas por una aplicación y evaluar el impacto de reemplazar una versión por otra. Explica por qué resulta importante verificar la procedencia de los paquetes y mantener un registro de las versiones desplegadas. Considera un servicio que necesita continuar funcionando mientras se aplica una corrección y analiza cómo las pruebas previas y los mecanismos de recuperación pueden reducir el riesgo de interrupciones. Desarrolla una respuesta técnica extensa con ejemplos de gestión de dependencias, validación de cambios y decisiones relacionadas con la reproducibilidad de un entorno experimental."
+  }
+]

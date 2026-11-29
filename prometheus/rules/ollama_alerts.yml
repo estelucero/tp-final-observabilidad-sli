@@ -1,0 +1,44 @@
+groups:
+  - name: ollama_alerts
+    rules:
+      - alert: OllamaTTFTSLOViolation
+        expr: |
+          histogram_quantile(0.95,
+            sum by (le, experiment_id) (
+              rate(ollama_ttft_seconds_bucket{experiment_id=~"E(0[1-9]|1[0-8])"}[1m])
+            )
+          ) >= 2
+        for: 30s
+        labels:
+          severity: critical
+        annotations:
+          summary: "TTFT p95 estimado alcanza el umbral del SLO"
+          description: "Experimento {{ $labels.experiment_id }}: {{ $value }} segundos."
+      - alert: OllamaServiceUnavailable
+        expr: ollama_service_available == 0
+        for: 15s
+        labels:
+          severity: critical
+        annotations:
+          summary: "Comprobacion de disponibilidad de Ollama fallida"
+      - alert: HighCPUUsage
+        expr: 100 * (1 - avg(rate(node_cpu_seconds_total{mode="idle"}[1m]))) > 90
+        for: 1m
+        labels:
+          severity: warning
+        annotations:
+          summary: "CPU no inactiva superior al 90%"
+      - alert: LowAvailableMemory
+        expr: 100 * node_memory_MemAvailable_bytes / node_memory_MemTotal_bytes < 15
+        for: 1m
+        labels:
+          severity: warning
+        annotations:
+          summary: "RAM disponible inferior al 15%"
+      - alert: OllamaProxyUnavailable
+        expr: up{job="ollama_proxy"} == 0
+        for: 15s
+        labels:
+          severity: critical
+        annotations:
+          summary: "Prometheus no puede recolectar las metricas del proxy"

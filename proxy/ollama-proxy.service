@@ -1,0 +1,16 @@
+[Unit]
+Description=Proxy de instrumentacion Ollama
+After=network.target ollama.service
+Wants=ollama.service
+[Service]
+User=lab
+Group=lab
+ExecStart=/home/lab/observabilidad/proxy/.venv/bin/python -m uvicorn app.main:app --host 127.0.0.1 --port 8000 --workers 1 --loop asyncio
+Restart=always
+RestartSec=3
+NoNewPrivileges=true
+PrivateTmp=true
+UMask=0027
+WorkingDirectory=/home/lab/observabilidad/proxy
+[Install]
+WantedBy=multi-user.target

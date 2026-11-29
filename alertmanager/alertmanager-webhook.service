@@ -1,0 +1,16 @@
+[Unit]
+Description=Receptor local de Alertmanager
+After=network.target
+[Service]
+User=alertmanager
+Group=alertmanager
+ExecStart=/usr/bin/python3 /usr/local/lib/alertmanager-webhook/receiver.py
+Restart=always
+RestartSec=3
+NoNewPrivileges=true
+PrivateTmp=true
+UMask=0027
+StandardOutput=journal
+StandardError=journal
+[Install]
+WantedBy=multi-user.target

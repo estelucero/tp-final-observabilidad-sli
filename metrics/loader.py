@@ -10,7 +10,7 @@ def load_run(path: Path, selected: str | None = None):
     if not scenarios:
         raise ValueError(f'No se encontraron escenarios en {path}')
     if not selected and [p.name for p in scenarios] != [f'E{i:02d}' for i in range(1, 19)]:
-        raise ValueError('Se esperaban E01–E18; use --experiment para un escenario individual')
+        raise ValueError('Se esperaban E01–E18')
     run_ids, request_ids = set(), set()
     for folder in scenarios:
         meta = json.loads((folder / 'metadata.json').read_text())
